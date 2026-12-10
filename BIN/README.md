@@ -16,3 +16,5 @@
 | 1 | 2 | [**BIN1005**](https://github.com/CollegeBoreal/BIN1005-200-27H-01) Architecture des systèmes informatiques |
 | 1 | 2 | **BIN1006** Algèbre linéaire |
 | 1 | 2 | **COM1010** - Professional Communication |
+
+[BINF-BINFS](images/BINF-BINFS.png)
