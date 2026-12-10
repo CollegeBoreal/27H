@@ -1,4 +1,6 @@
 # 27H
 Hiver 2027
 
-:a: [Techniques des systèmes informatiques](TSIQ)
+:a: [Baccalauréat en informatique](BINF)
+
+:b: [Techniques des systèmes informatiques](TSIQ)
