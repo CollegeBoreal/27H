@@ -17,4 +17,4 @@
 | 1 | 2 | **BIN1006** Algèbre linéaire |
 | 1 | 2 | **COM1010** - Professional Communication |
 
-<image src=images/BINF-BINFS.png width=50% height=50% > </image>
+<image src=images/BINF-BSIF.png width=50% height=50% > </image>
