@@ -21,7 +21,7 @@
 | Sécurité en réseautique                                        | INF1076
 | Administration d’infrastructure informatique I                 | INF1100
 | Administration de bases de données                             | INF1099      | [0️⃣3️⃣](https://github.com/CollegeBoreal/INF1099-201-27H-03)
-| Programmation de systèmes                                      | INF1102      | [0️⃣4️⃣](https://github.com/CollegeBoreal/INF1102-201-27H-03) 🔗 [0️⃣5️⃣](https://github.com/CollegeBoreal/INF1102-201-27H-05) 🔗 [0️⃣6️⃣](https://github.com/CollegeBoreal/INF1102-201-27H-06)
+| Programmation de systèmes                                      | INF1102      | [0️⃣4️⃣](https://github.com/CollegeBoreal/INF1102-201-27H-04) 🔗 [0️⃣5️⃣](https://github.com/CollegeBoreal/INF1102-201-27H-05) 🔗 [0️⃣6️⃣](https://github.com/CollegeBoreal/INF1102-201-27H-06)
 | Gestion de projets informatiques                               | INF1101
 | Gestion des communications en informatique                     | INF1103
 | Formation générale au choix                                    | GENxxxx
